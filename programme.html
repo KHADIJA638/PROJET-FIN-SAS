@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programmes - SimplonCode</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <img src="logo.png" alt="Logo SimplonCode" />
+    <div id="navs">
+      <a href="Accueil.html">Accueil</a>
+      <a href="contact.html">Contact</a>
+      <a href="programme.html" class="active">Programmes</a>
+      
+    </div>
+  </nav>
+
+  <main>
+    <h1>Nos Programmes</h1>
+
+    <form id="programmeForm">
+      <input type="text" id="title" placeholder="Titre du programme" required />
+      <textarea id="description" placeholder="Description" required></textarea>
+      <input type="text" id="duration" placeholder="Durée (ex: 12 semaines)" required />
+      <input type="text" id="skills" placeholder="Compétences (séparées par des virgules)" required />
+      <button type="submit">Ajouter le programme</button>
+    </form>
+
+    <div id="programmesContainer"></div>
+  </main>
+
+  <footer>
+    📍 Adresse : 123 Rue de la Tech, Casablanca | ☎ Téléphone : +212 6 12 34 56 78 | 📧 contact@simploncode.ma
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
