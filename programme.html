@@ -9,12 +9,12 @@
 </head>
 <body>
 
-  <nav>
-    <img src="logo.png" alt="Logo SimplonCode" />
-    <div id="navs">
+  <nav class="navbar">
+    <img   src="logo.png" alt="Logo SimplonCode" class="logo" />
+    <div class="nav-links">
       <a href="Accueil.html">Accueil</a>
       <a href="contact.html">Contact</a>
-      <a href="programme.html" class="active">Programmes</a>
+      <a href="programme.html">Programmes</a>
       
     </div>
   </nav>
@@ -30,11 +30,14 @@
       <button type="submit">Ajouter le programme</button>
     </form>
 
-    <div id="programmesContainer"></div>
+    <div id="programmeContainer"></div>
   </main>
 
-  <footer>
-    📍 Adresse : 123 Rue de la Tech, Casablanca | ☎ Téléphone : +212 6 12 34 56 78 | 📧 contact@simploncode.ma
+  <footer class="footer">
+    <h3>Coordonnées :</h3>
+    <p>📍 Adresse : 123 Rue de la Tech, Casablanca</p>
+    <p>☎ Téléphone : +212 6 12 34 56 78</p>
+    <p>📧 Email : contact@simploncode.ma</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>

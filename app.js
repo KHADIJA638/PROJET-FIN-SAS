@@ -1,10 +1,10 @@
 
 const apiUrl = "http://localhost:3000/programme";
 
-const container = document.getElementById("programmesContainer");
+const container = document.getElementById("programmeContainer");
 const form = document.getElementById("programmeForm");
 
-function loadProgrammes() {
+function loadProgramme() {
   axios.get(apiUrl)
     .then(response => {
       container.innerHTML = "";
@@ -36,7 +36,7 @@ form.addEventListener("submit", event => {
   axios.post(apiUrl, newProg)
     .then(() => {
       form.reset();
-      loadProgrammes();
+      loadProgramme();
     })
     .catch(error => console.error(error));
 });

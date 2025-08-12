@@ -2,9 +2,16 @@
 body { margin: 0; font-family: Arial, sans-serif; background: #f8f9fa; color: #333; }
 
 .navbar { display: flex;
-     justify-content: space-between; align-items: center; background: #0077cc; padding: 10px 20px; } .logo { height: 50px; } .nav-links a { color: white; margin-left: 20px; text-decoration: none; font-weight: bold; } .nav-links a:hover { text-decoration: underline; }
+     justify-content: space-between; align-items: center; background: #CDEAE0; padding: 10px 20px;
+height: 60PX; }
+      .logo { height: 160px;
+     width: 160PX; } 
+      .nav-links a { color: white; margin-left: 20px; text-decoration: none; font-weight: bold; } .nav-links a:hover { text-decoration: underline; }
 
-.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; background: #e9f5ff; padding: 20px; } .hero-img { width: 100%; border-radius: 10px; } .hero-text { padding: 20px; } .hero-text h1 { color: #0077cc; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; background: #e9f5ff; padding: 20px; } .hero-img { width: 100%; border-radius: 10px; } .hero-text { padding: 20px;
+      color:#3A3A3A;
+
+} .hero-text h1 { color: #0077cc; }
 
 section { padding: 40px 20px; max-width: 1100px; margin: auto; } h2 { color: #0077cc; text-align: center; margin-bottom: 20px; } p { line-height: 1.6; }
 
@@ -21,7 +28,7 @@ section { padding: 40px 20px; max-width: 1100px; margin: auto; } h2 { color: #00
 
  .form-section { margin-top: 40px; } form { display: flex; flex-direction: column; gap: 15px; } form input, form button { padding: 10px; border-radius: 5px; border: 1px solid #ccc; } form button { background: #0b3d91; color: white; border: none; cursor: pointer; } form button:hover { background: #092a63; }
 
-footer { background: #0b3d91; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+footer { background: #1F4E79; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
 
 
  body { font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333; }
