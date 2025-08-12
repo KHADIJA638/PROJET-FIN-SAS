@@ -1,10 +1,10 @@
 
 const apiUrl = "http://localhost:3000/programme";
 
-const container = document.getElementById("programmeContainer");
-const form = document.getElementById("programmeForm");
+const container = document.getElementById("programmecontainer");
+const form = document.getElementById("programmeform");
 
-function loadProgramme() {
+function loadprogramme() {
   axios.get(apiUrl)
     .then(response => {
       container.innerHTML = "";
@@ -16,7 +16,7 @@ function loadProgramme() {
           <p>${prog.description}</p>
           <p><strong>Durée :</strong> ${prog.duration}</p>
           <div class="skills">
-            ${prog.skills.map(skill => <span class="skill-tag">${skill}</span>).join("")}
+          ${prog.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join("")}
           </div>
         `;
         container.appendChild(card);
@@ -36,9 +36,9 @@ form.addEventListener("submit", event => {
   axios.post(apiUrl, newProg)
     .then(() => {
       form.reset();
-      loadProgramme();
+      loadprogramme();
     })
     .catch(error => console.error(error));
 });
 
-loadProgrammes();
+loadprogramme();

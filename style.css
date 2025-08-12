@@ -33,8 +33,8 @@ footer { background: #1F4E79; color: white; text-align: center; padding: 15px 0;
 
  body { font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333; }
 
- main { max-width: 900px; margin: 20px auto; padding: 0 10px; } h1 { text-align: center; color: #2c3e50; margin-bottom: 20px; }
+ main { max-width: 900px; margin: 20px auto; padding: 0 10px; } h1 { text-align: center; color: #0077cc; margin-bottom: 20px; }
 
  form { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 20px; display: flex; flex-direction: column; gap: 12px; } form input, form textarea, form button { padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; } form button { background-color: #2980b9; color: white; border: none; cursor: pointer; font-weight: bold; transition: background-color 0.3s ease; } form button:hover { background-color: #1f6391; }
 
-#programmesContainer .programme-card { background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); padding: 15px; margin-bottom: 12px; } .programme-card h3 { margin-bottom: 8px; color: #2c3e50; } .programme-card p { margin-bottom: 8px; line-height: 1.4; } .skills { margin-top: 8px; } .skill-tag { display: inline-block; background: #3498db; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; margin-right: 5px; margin-bottom: 5px; }
+#programmecontainer .programme-card { background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); padding: 15px; margin-bottom: 12px; } .programme-card h3 { margin-bottom: 8px; color: #2c3e50; } .programme-card p { margin-bottom: 8px; line-height: 1.4; } .skills { margin-top: 8px; } .skill-tag { display: inline-block; background: #3498db; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; margin-right: 5px; margin-bottom: 5px; }
